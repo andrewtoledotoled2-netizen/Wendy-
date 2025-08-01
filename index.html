@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para mi amada Wendy - Andrew Toledo</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="page" id="page1">
+            <div class="content">
+                <div class="hearts-animation">
+                    <div class="heart"></div>
+                    <div class="heart"></div>
+                    <div class="heart"></div>
+                    <div class="heart"></div>
+                    <div class="heart"></div>
+                </div>
+                
+                <h1 class="main-title">Para mi hermosa Wendy</h1>
+                <div class="subtitle">Mi amor, mi vida, mi todo</div>
+                
+                <div class="romantic-message">
+                    <p>Con cada latido de mi corazón, te amo más.</p>
+                    <p class="signature">- Andrew Toledo</p>
+                </div>
+                
+                <div class="image-container">
+                    <img src="images/wendy_andrew.jpg" alt="Wendy y Andrew juntos" class="romantic-image">
+                </div>
+                
+                <button class="next-btn" onclick="nextPage()">Continuar ❤️</button>
+            </div>
+        </div>
+        
+        <div class="page hidden" id="page2">
+            <div class="content">
+                <h2 class="page-title">Mi amada Wendy</h2>
+                
+                <div class="love-letter">
+                    <p>Desde el día en que nuestros caminos se cruzaron, mi mundo se iluminó de una manera que nunca creí posible. Eres la melodía que da ritmo a mi corazón, la luz que guía mis pasos y la razón de mi eterna sonrisa.</p>
+                    
+                    <p>Cada momento a tu lado es un tesoro, una aventura que anhelo vivir una y otra vez. Eres mi presente, mi futuro y mi más hermoso sueño hecho realidad.</p>
+                    
+                    <p class="highlight">Te amo con cada fibra de mi ser, hoy y siempre.</p>
+                </div>
+                
+                <div class="image-container">
+                    <img src="images/wendy_eyes.jpg" alt="Los hermosos ojos de Wendy" class="romantic-image">
+                </div>
+                
+                <div class="navigation">
+                    <button class="prev-btn" onclick="prevPage()">❤️ Anterior</button>
+                    <button class="next-btn" onclick="nextPage()">Continuar ❤️</button>
+                </div>
+            </div>
+        </div>
+        
+        <div class="page hidden" id="page3">
+            <div class="content">
+                <h2 class="page-title">Poemas y Frases del Corazón</h2>
+                
+                <div class="poems-section">
+                    <div class="poem">
+                        <h3>Para ti, mi amor</h3>
+                        <p>Tus ojos, dos luceros que iluminan mi sendero,<br>
+                        tu sonrisa, el sol que ahuyenta cualquier miedo.<br>
+                        Tu voz, la melodía que calma mi alma,<br>
+                        tu presencia, mi más anhelada calma.</p>
+                    </div>
+                    
+                    <div class="poem">
+                        <h3>Eternidad</h3>
+                        <p>En cada suspiro, un te amo escondido,<br>
+                        en cada mirada, un universo compartido.<br>
+                        Eres el sueño que se hizo realidad,<br>
+                        mi amor eterno, mi felicidad.</p>
+                    </div>
+                    
+                    <div class="romantic-quotes">
+                        <blockquote>"Si tuviera que elegir entre respirar y amarte, usaría mi último aliento para decirte cuánto te amo."</blockquote>
+                        
+                        <blockquote>"Contigo, cada día es San Valentín, cada momento es un poema, cada caricia es una eternidad."</blockquote>
+                        
+                        <blockquote>"Eres la casualidad más bonita que me ha pasado en la vida."</blockquote>
+                    </div>
+                </div>
+                
+                <div class="navigation">
+                    <button class="prev-btn" onclick="prevPage()">❤️ Anterior</button>
+                    <button class="next-btn" onclick="nextPage()">Continuar ❤️</button>
+                </div>
+            </div>
+        </div>
+        
+        <div class="page hidden" id="page4">
+            <div class="content">
+                <h2 class="page-title">Nuestros Recuerdos Especiales</h2>
+                
+                <div class="memories-section">
+                    <div class="memory">
+                        <p>Recuerdo el día en que nos conocimos, fue como si el destino hubiera tejido nuestros caminos para unirse. Desde ese primer instante, supe que algo mágico había comenzado.</p>
+                    </div>
+                    
+                    <div class="memory">
+                        <p>Cada risa compartida, cada abrazo que nos dimos, cada mirada cómplice... son tesoros que guardo en lo más profundo de mi corazón. Son la prueba de que nuestro amor es real y eterno.</p>
+                    </div>
+                    
+                    <div class="memory">
+                        <p>Nuestras aventuras, grandes y pequeñas, han construido la historia de nuestro amor. Desde paseos bajo la luna hasta noches de películas, cada momento contigo es una bendición.</p>
+                    </div>
+                    
+                    <div class="memory highlight">
+                        <p>Gracias por cada recuerdo, por cada sonrisa, por cada lágrima que hemos compartido. Eres mi compañera de vida, mi mejor amiga y mi amor verdadero.</p>
+                    </div>
+                </div>
+                
+                <div class="image-container">
+                    <img src="images/wendy_motorcycle.jpg" alt="Mi hermosa Wendy" class="romantic-image">
+                </div>
+                
+                <div class="navigation">
+                    <button class="prev-btn" onclick="prevPage()">❤️ Anterior</button>
+                    <button class="next-btn" onclick="nextPage()">Continuar ❤️</button>
+                </div>
+            </div>
+        </div>
+        
+        <div class="page hidden" id="page5">
+            <div class="content">
+                <h2 class="page-title">Nuestro Futuro Juntos</h2>
+                
+                <div class="future-section">
+                    <div class="promise">
+                        <p>Mirando hacia el futuro, solo puedo imaginar una vida llena de amor, risas y sueños cumplidos a tu lado. Cada día contigo es un paso más hacia la felicidad eterna.</p>
+                    </div>
+                    
+                    <div class="promise">
+                        <p>Prometo amarte incondicionalmente, apoyarte en cada paso de tu camino, ser tu refugio en la tormenta y tu sol en los días grises. Prometo ser tu compañero, tu confidente y tu mejor amigo, siempre.</p>
+                    </div>
+                    
+                    <div class="promise">
+                        <p>Construiremos un futuro juntos, lleno de aventuras, de momentos inolvidables y de un amor que crecerá con cada amanecer. Nuestro amor es el cimiento de nuestro mañana.</p>
+                    </div>
+                    
+                    <div class="promise highlight">
+                        <p>Gracias por permitirme soñar contigo, por ser mi inspiración y por hacer de mi vida un cuento de hadas. Te amo, mi Wendy, hoy, mañana y por toda la eternidad.</p>
+                    </div>
+                </div>
+                
+                <div class="image-container">
+                    <img src="images/romantic3.jpg" alt="Futuro juntos" class="romantic-image">
+                </div>
+                
+                <div class="navigation">
+                    <button class="prev-btn" onclick="prevPage()">❤️ Anterior</button>
+                    <button class="next-btn" onclick="nextPage()">Mensaje Final ❤️</button>
+                </div>
+            </div>
+        </div>
+        
+        <div class="page hidden" id="page6">
+            <div class="content">
+                <div class="final-message">
+                    <h2 class="page-title">Con todo mi amor</h2>
+                    
+                    <div class="hearts-animation">
+                        <div class="heart"></div>
+                        <div class="heart"></div>
+                        <div class="heart"></div>
+                    </div>
+                    
+                    <div class="final-text">
+                        <p>Wendy Zeledon, eres y serás siempre el amor de mi vida.</p>
+                        <p>Cada palabra en este sitio web sale desde lo más profundo de mi corazón.</p>
+                        <p class="signature-final">Con amor infinito,<br><strong>Andrew Toledo</strong></p>
+                    </div>
+                    
+                    <div class="restart-section">
+                        <button class="restart-btn" onclick="restartJourney()">Volver al inicio ❤️</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,403 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Georgia', serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+.container {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+}
+
+.page {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    opacity: 1;
+    transform: translateX(0);
+    transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.page.hidden {
+    opacity: 0;
+    transform: translateX(100%);
+    pointer-events: none;
+}
+
+.page.slide-out {
+    opacity: 0;
+    transform: translateX(-100%);
+}
+
+.content {
+    max-width: 800px;
+    width: 100%;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.95);
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(10px);
+    position: relative;
+}
+
+.main-title {
+    font-size: 3.5rem;
+    color: #2c3e50;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+    animation: fadeInUp 1s ease-out;
+}
+
+.page-title {
+    font-size: 2.5rem;
+    color: #2c3e50;
+    margin-bottom: 30px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.subtitle {
+    font-size: 1.5rem;
+    color: #e74c3c;
+    margin-bottom: 30px;
+    font-style: italic;
+    animation: fadeInUp 1s ease-out 0.3s both;
+}
+
+.romantic-message {
+    margin: 30px 0;
+    animation: fadeInUp 1s ease-out 0.6s both;
+}
+
+.romantic-message p {
+    font-size: 1.3rem;
+    color: #34495e;
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+.signature {
+    font-size: 1.1rem;
+    color: #e74c3c;
+    font-style: italic;
+    font-weight: bold;
+}
+
+.signature-final {
+    font-size: 1.3rem;
+    color: #e74c3c;
+    font-style: italic;
+    margin-top: 30px;
+}
+
+.love-letter p {
+    font-size: 1.2rem;
+    color: #34495e;
+    margin-bottom: 20px;
+    line-height: 1.7;
+    text-align: justify;
+}
+
+.highlight {
+    background: linear-gradient(120deg, #f093fb 0%, #f5576c 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    font-weight: bold;
+    font-size: 1.3rem !important;
+}
+
+.poems-section {
+    margin: 30px 0;
+}
+
+.poem {
+    margin-bottom: 40px;
+    padding: 25px;
+    background: rgba(231, 76, 60, 0.1);
+    border-radius: 15px;
+    border-left: 5px solid #e74c3c;
+}
+
+.poem h3 {
+    color: #e74c3c;
+    font-size: 1.4rem;
+    margin-bottom: 15px;
+}
+
+.poem p {
+    font-size: 1.1rem;
+    color: #2c3e50;
+    line-height: 1.6;
+    font-style: italic;
+}
+
+.romantic-quotes {
+    margin-top: 40px;
+}
+
+.romantic-quotes blockquote {
+    font-size: 1.2rem;
+    color: #34495e;
+    font-style: italic;
+    margin: 25px 0;
+    padding: 20px;
+    background: rgba(52, 152, 219, 0.1);
+    border-radius: 15px;
+    border-left: 5px solid #3498db;
+    position: relative;
+}
+
+.romantic-quotes blockquote::before {
+    content: '"';
+    font-size: 4rem;
+    color: #3498db;
+    position: absolute;
+    top: -10px;
+    left: 15px;
+    opacity: 0.3;
+}
+
+.memories-section, .future-section {
+    margin: 30px 0;
+}
+
+.memory, .promise {
+    margin-bottom: 30px;
+    padding: 25px;
+    background: rgba(155, 89, 182, 0.1);
+    border-radius: 15px;
+    border-left: 5px solid #9b59b6;
+}
+
+.memory p, .promise p {
+    font-size: 1.2rem;
+    color: #2c3e50;
+    line-height: 1.7;
+    text-align: justify;
+}
+
+.image-container {
+    margin: 30px 0;
+    animation: fadeInUp 1s ease-out 0.9s both;
+}
+
+.romantic-image {
+    max-width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease;
+}
+
+.romantic-image:hover {
+    transform: scale(1.05);
+}
+
+.navigation {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 40px;
+    gap: 20px;
+}
+
+.next-btn, .prev-btn, .restart-btn {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    font-size: 1.1rem;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    font-family: 'Georgia', serif;
+}
+
+.next-btn:hover, .prev-btn:hover, .restart-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+}
+
+.next-btn {
+    animation: fadeInUp 1s ease-out 1.2s both;
+}
+
+.final-message {
+    text-align: center;
+}
+
+.final-text p {
+    font-size: 1.4rem;
+    color: #2c3e50;
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+.restart-section {
+    margin-top: 40px;
+}
+
+/* Animación de corazones */
+.hearts-animation {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    overflow: hidden;
+}
+
+.heart {
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    background: #e74c3c;
+    transform: rotate(45deg);
+    animation: float 6s infinite ease-in-out;
+}
+
+.heart::before,
+.heart::after {
+    content: '';
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    background: #e74c3c;
+    border-radius: 50%;
+}
+
+.heart::before {
+    top: -10px;
+    left: 0;
+}
+
+.heart::after {
+    top: 0;
+    left: -10px;
+}
+
+.heart:nth-child(1) {
+    left: 10%;
+    animation-delay: 0s;
+}
+
+.heart:nth-child(2) {
+    left: 30%;
+    animation-delay: 1s;
+}
+
+.heart:nth-child(3) {
+    left: 50%;
+    animation-delay: 2s;
+}
+
+.heart:nth-child(4) {
+    left: 70%;
+    animation-delay: 3s;
+}
+
+.heart:nth-child(5) {
+    left: 90%;
+    animation-delay: 4s;
+}
+
+@keyframes float {
+    0% {
+        top: 100%;
+        opacity: 0;
+    }
+    10% {
+        opacity: 1;
+    }
+    90% {
+        opacity: 1;
+    }
+    100% {
+        top: -100px;
+        opacity: 0;
+    }
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .content {
+        padding: 20px;
+        margin: 10px;
+    }
+    
+    .main-title {
+        font-size: 2.5rem;
+    }
+    
+    .page-title {
+        font-size: 2rem;
+    }
+    
+    .subtitle {
+        font-size: 1.2rem;
+    }
+    
+    .romantic-message p,
+    .love-letter p,
+    .memory p,
+    .promise p {
+        font-size: 1rem;
+    }
+    
+    .navigation {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .next-btn, .prev-btn, .restart-btn {
+        width: 100%;
+        max-width: 300px;
+    }
+    
+    .romantic-image {
+        height: 200px;
+    }
+}
+
+@media (max-width: 480px) {
+    .main-title {
+        font-size: 2rem;
+    }
+    
+    .page-title {
+        font-size: 1.5rem;
+    }
+    
+    .content {
+        padding: 15px;
+    }
+}
+
